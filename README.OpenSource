@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "icu",
+        "License": "Unicode-3.0",
+        "License File": "LICENSE",
+        "Version Number": "77-1",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/icu.git@a86a32e67b8d1384b33f8fa48c83a6079b86f8cd",
+        "Description": "第三方软件icu，Unicode和全球化支持库"
+    }
+]
